@@ -1,0 +1,20 @@
+{
+  "name": "projecturl",
+  "version": "1.0.0",
+  "description": "Create Url Project Using Node.js ",
+  "license": "ISC",
+  "author": "Amit Gupta",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "ejs": "^6.0.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.9.3",
+    "nanoid": "^6.0.1",
+    "nodemon": "^3.1.14",
+    "shortid": "^2.2.17"
+  }
+}
